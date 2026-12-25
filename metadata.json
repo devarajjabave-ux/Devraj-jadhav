@@ -1,0 +1,6 @@
+{
+  "name": "Scan&Prints",
+  "description": "Self-service QR Scan-to-Print web app and shopkeeper dashboard for Xerox and print centers with live queue, tiered pricing, kiosk options, hardware routing, QR standee generator, and passport photo maker.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
